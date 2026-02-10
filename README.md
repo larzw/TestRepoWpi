@@ -1,2 +1,1 @@
-# TestRepoWpi
-Test of git for WPI students
+Getting familiar to Github and doing the forking today!
