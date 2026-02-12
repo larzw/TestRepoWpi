@@ -1,2 +1,2 @@
 # TestRepoWpi
-Test of git for WPI students
+added by Benson for example
